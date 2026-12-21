@@ -4,7 +4,7 @@
 
 ## 🚀 What I'm working on
 
-- Co-building **evalve**, an AI-powered support and operations platform
+- **evalve**, an AI-powered support and operations platform
 - Exploring agentic workflows and practical applications of LLMs
 
 ## 🧰 Toolbox
