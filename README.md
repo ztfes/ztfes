@@ -1,4 +1,4 @@
-# Hi, I'm Zach Fester 👋
+# Hi, I'm Zach 👋
 
 **Software engineer | Former NASA spacesuit engineer | Co-Creator of [evalve](https://github.com/evalve-app)**
 
