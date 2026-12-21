@@ -4,7 +4,7 @@
 
 ## 🚀 What I'm working on
 
-- **evalve**, an AI-powered support and operations platform
+- **Evalve:** automated experiments to improve AI agent reliability. Self-hosted, replay-based evals scored with pass<sup>k</sup>.
 - Exploring agentic workflows and practical applications of LLMs
 
 ## 🧰 Toolbox
